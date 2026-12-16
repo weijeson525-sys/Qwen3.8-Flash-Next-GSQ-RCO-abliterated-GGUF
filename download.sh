@@ -83,5 +83,5 @@ case "${1:-Q2_0}" in
     echo "       ./download.sh --mmproj      download the mmproj vision file only"
     echo "Default QUANT: Q2_0"
     ;;
-  *) download_quant "$1" ;;
+  *) download_quant "${1:-Q2_0}" ;;
 esac
